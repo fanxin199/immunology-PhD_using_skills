@@ -1,3 +1,5 @@
+
+
 # immunology-PhD_using_skills
 
 An open repository of reusable AI skills for immunology, bioinformatics, scientific writing, and presentation workflows. The skills collected here are personally designed, authored, and maintained by the repository owner, then refined through real use before publication.
@@ -48,7 +50,7 @@ This repository documents and distributes the skills. The official usage pattern
 1. Clone or download this repository.
 2. Pick the skill folder you want from [`skills/`](skills).
 3. Copy that folder into your local skill directory, for example `.claude/skills/<skill-name>`.
-4. Trigger the skill from your AI workflow using the folder name or the matching description in `SKILL.md`.
+4. Trigger the skill from your AI workflow using the `name` field in `SKILL.md` (usually the folder name) or the matching description.
 
 本仓库只承诺这一种使用路径：从 `skills/` 中挑选需要的 skill 目录，复制到你自己的本地 skill 目录，例如 `.claude/skills/<skill-name>`。
 
